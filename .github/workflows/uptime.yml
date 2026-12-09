@@ -65,7 +65,17 @@ jobs:
           # proíbe frame-ancestors menciona o termo e NÃO pode disparar o
           # alerta, então o teste olha só o conteúdo da meta (com as
           # quebras de linha achatadas, porque a tag ocupa várias linhas).
-          csp=$(echo "$html" | tr '\n' ' ' | grep -o 'http-equiv="Content-Security-Policy"[^>]*' || true)
+          # Sem mascaramento de erro (baseline A2): a ausência da meta CSP é falha
+          # explícita — o `sed` extrai sem mascarar erro (sai 0 mesmo sem
+          # casar), e a ausência é tratada pelo `grep -q` abaixo, que
+          # falha o passo. A extração por `sed` foi validada contra o
+          # site ao vivo em 2026-12-09: resultado byte-idêntico ao
+          # `grep -o` anterior, meta CSP presente, sem frame-ancestors.
+          if ! echo "$html" | tr '\n' ' ' | grep -q 'http-equiv="Content-Security-Policy"'; then
+            echo "CSP via meta ausente"
+            exit 1
+          fi
+          csp=$(echo "$html" | tr '\n' ' ' | sed -n 's/.*\(http-equiv="Content-Security-Policy"[^>]*\).*/\1/p')
           if echo "$csp" | grep -q 'frame-ancestors'; then
             echo "frame-ancestors presente na meta CSP — a diretiva só vale por header e o navegador emite mensagem no console (A39: console totalmente silencioso)"
             exit 1
