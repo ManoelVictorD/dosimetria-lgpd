@@ -95,6 +95,7 @@ Requisitos: Node ≥ 24.24.0 (release de segurança de 09/dez/2026 — baseline 
 - **Sem segredos no código** (Gitleaks bloqueante no CI), **sem dependência HIGH/CRITICAL** (`npm audit --audit-level=high` bloqueante), **SAST bloqueante** (Semgrep + CodeQL `security-extended` com SARIF), **Actions fixadas por SHA** com `actions.lock` verificado, **Dependabot** (alerts + security updates), **secret scanning + push protection**.
 - **CSP restrita via `<meta>`** (sem `unsafe-inline`/`unsafe-eval`; `frame-ancestors` nunca vai para a meta — a proteção contra framing é o frame-buster em `src/main.tsx`), **console totalmente silencioso** (verificado por leitura real com Playwright headless).
 - Modelo de ameaça completo em [`THREAT-MODEL.md`](THREAT-MODEL.md); teste adversário em [`docs/TESTE-ADVERSARIO.md`](docs/TESTE-ADVERSARIO.md); resposta a incidente em [`docs/INCIDENT-RESPONSE.md`](docs/INCIDENT-RESPONSE.md); arquitetura em [`docs/architecture.md`](docs/architecture.md). Reporte de vulnerabilidade: ver [`SECURITY.md`](SECURITY.md).
+- **Canary token (A49):** tripwire de detecção — http://canarytokens.com/tags/terms/lozrk5f60mrihsdcvmi7xdp4h/payments.js — se alguém acessar essa URL, um alerta vai para o e-mail de monitoramento do mantenedor.
 
 ## Fontes
 
