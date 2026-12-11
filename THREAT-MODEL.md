@@ -208,3 +208,5 @@ aplica está no §6 com o motivo.
   verificada item a item (seção 1 + seção 3); console totalmente silencioso
   por leitura real com Playwright headless (0 mensagens); teste adversário
   em `docs/TESTE-ADVERSARIO.md` sem vetor burlado.
+
+- **Canary tokens (A49):** sem canary URL plantada nesta versão — a geração de token no canarytokens.org exige e-mail de alerta + desafio Turnstile, que dependem do Manoel (auditoria 11/12/2026); reavaliar quando ele informar o e-mail de alerta.
