@@ -209,4 +209,4 @@ aplica está no §6 com o motivo.
   por leitura real com Playwright headless (0 mensagens); teste adversário
   em `docs/TESTE-ADVERSARIO.md` sem vetor burlado.
 
-- **Canary token (A49):** PLANTADA 11/12 — URL: http://canarytokens.com/tags/terms/lozrk5f60mrihsdcvmi7xdp4h/payments.js, alerta para victorduarterabelo@gmail.com (tipo URL, nunca credencial). Se ela for acessada, alguém está bisbilhotando o repositório.
+- **Canary token (A49):** PLANTADA 11/12 — URL: https://canarytokens.com/tags/terms/lozrk5f60mrihsdcvmi7xdp4h/payments.js alerta para victorduarterabelo@gmail.com (tipo URL, nunca credencial). Se ela for acessada, alguém está bisbilhotando o repositório.
