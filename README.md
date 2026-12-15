@@ -47,7 +47,7 @@ empresa cessar a infração antes de qualquer procedimento, a multa estimada cai
 ```bash
 git clone https://github.com/ManoelVictorD/dosimetria-lgpd.git
 cd dosimetria-lgpd
-npm install
+npm ci
 npm run dev      # abre em http://localhost:5173
 ```
 
