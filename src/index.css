@@ -94,3 +94,10 @@ html {
     border-radius: 0 !important;
   }
 }
+
+/* Personalidade onda 3 (16/12/2026): balança da dosimetria — direção própria, fora do esqueleto repetido. */
+body{background-image:repeating-linear-gradient(180deg,transparent 0 27px,#581c8718 27px 28px)}
+h1,h2{font-family:Georgia,'Times New Roman',serif;letter-spacing:-.02em}
+section,article,.card,.cartao{border-radius:6px}
+button,.botao{border-radius:6px}
+header{border-bottom:4px solid #581c87}
