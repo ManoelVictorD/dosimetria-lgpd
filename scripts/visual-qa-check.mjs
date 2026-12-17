@@ -97,7 +97,7 @@ function conferir(condicao, mensagem) {
 
 // Estados reais da UI: carregando (placeholder inicial), vazio e erro são
 // exercitados no navegador — implementação específica deste repositório.
-async function exercitarEstados(page, context) {
+async function exercitarEstados(page, _context) {
   const texto = () => page.evaluate(() => document.body.innerText);
   const faturamento = page.getByLabel("Faturamento anual em reais");
   await faturamento.fill("abc");
