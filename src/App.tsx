@@ -23,6 +23,7 @@ const TABS: Array<{ id: Tab; label: string }> = [
 ];
 
 export default function App() {
+  useEffect(() => { document.getElementById('carregando-inicial')?.remove(); }, []);
   const [tab, setTab] = useState<Tab>('simulador');
   const [params, setParams] = useState<ParameterSet>(DEFAULT_PARAMETERS);
   const [loadRequest, setLoadRequest] = useState<SavedSimulation | null>(null);

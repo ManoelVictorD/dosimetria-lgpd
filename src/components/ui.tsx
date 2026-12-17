@@ -9,7 +9,7 @@ export function SectionTitle({ index, title, children }: { index: string; title:
   return (
     <div className="mb-4">
       <div className="flex items-baseline gap-3">
-        <span className="font-display text-2xl font-bold text-wine-300" aria-hidden="true">
+        <span className="font-display text-2xl font-bold text-wine-600" aria-hidden="true">
           {index}
         </span>
         <h2 className="font-display text-xl font-bold text-wine-900 sm:text-2xl">{title}</h2>
