@@ -4,6 +4,9 @@ Formato Keep a Changelog; versionamento SemVer.
 
 ## [Não lançado]
 ### Adicionado
+- Captura visual atual da elevação gravada para o artifact do CI, para
+  revisão visual e atualização da baseline com a imagem do próprio
+  runner. Teto de diferença intacto.
 - Elevações ESP-01–21 (2026-12-18): produto/ADR, privacidade LGPD,
   SLO/rollback, release fechada com SBOM e atestação, teclado/foco/
   movimento reduzido, lint e formato reais no CI, catálogo exaustivo

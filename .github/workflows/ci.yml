@@ -336,6 +336,7 @@ jobs:
           CHROME_PATH: /usr/bin/google-chrome
         run: npm run test:ui-elevacao
       - name: QA visual 3 viewports + console zero + estados (1440/768/390)
+        if: ${{ !cancelled() }}
         env:
           CHROME_PATH: /usr/bin/google-chrome
         run: node scripts/visual-qa-check.mjs --serve dist --base /dosimetria-lgpd/
