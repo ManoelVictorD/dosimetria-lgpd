@@ -119,7 +119,7 @@ export const DEFAULT_PARAMETERS: ParameterSet = {
   source:
     'Resolução CD/ANPD nº 4, de 24/02/2023 (Apêndice I) + art. 52, II, da Lei nº 13.709/2018 (LGPD) + minuta da Consulta Pública ANPD nº 02/2026 (art. 4º-A; régua do ECA Digital e do Marco Civil). Ver README § Fontes.',
   notes:
-    'v1.0.0 — versão inicial: regra vigente (LGPD) + minuta CP 02/2026 marcada como não vigente. Alíquotas e fatores copiados do Apêndice I da Res. nº 4/2023 e da minuta publicada na plataforma Brasil Participativo.',
+    'v1.0.0, versão inicial: regra vigente (LGPD) + minuta CP 02/2026 marcada como não vigente. Alíquotas e fatores copiados do Apêndice I da Res. nº 4/2023 e da minuta publicada na plataforma Brasil Participativo.',
   laws: {
     lgpd: {
       id: 'lgpd',
@@ -146,7 +146,7 @@ export const DEFAULT_PARAMETERS: ParameterSet = {
       cap: { pct: 0.1, absoluteCents: 5_000_000_000 },
       inForce: false,
       statusNote:
-        'MINUTA em consulta pública (CP ANPD nº 02/2026, encerrada em 30/11/2026). Ainda não vale — o valor aqui é uma projeção do que a minuta propõe.',
+        'MINUTA em consulta pública (CP ANPD nº 02/2026, encerrada em 30/11/2026). Ainda não vale, o valor aqui é uma projeção do que a minuta propõe.',
     },
     'marco-civil': {
       id: 'marco-civil',
@@ -160,7 +160,7 @@ export const DEFAULT_PARAMETERS: ParameterSet = {
       cap: { pct: 0.1, absoluteCents: 5_000_000_000 },
       inForce: false,
       statusNote:
-        'MINUTA em consulta pública (CP ANPD nº 02/2026, encerrada em 30/11/2026). Ainda não vale — o valor aqui é uma projeção do que a minuta propõe.',
+        'MINUTA em consulta pública (CP ANPD nº 02/2026, encerrada em 30/11/2026). Ainda não vale, o valor aqui é uma projeção do que a minuta propõe.',
     },
   },
   factors: {
@@ -191,17 +191,17 @@ export const GRAVITY_LABELS: Record<Gravity, string> = {
 export const GRAVITY_DESCRIPTIONS: Record<Gravity, string> = {
   leve: 'Não se enquadra como média nem grave (classificação por eliminação).',
   media:
-    'Afeta significativamente interesses e direitos fundamentais dos titulares — impede ou limita o uso de um serviço ou o exercício de direitos, ou causa dano material ou moral (discriminação, fraude, uso indevido de identidade).',
+    'Afeta significativamente interesses e direitos fundamentais dos titulares, impede ou limita o uso de um serviço ou o exercício de direitos, ou causa dano material ou moral (discriminação, fraude, uso indevido de identidade).',
   grave:
     'Obstrução à fiscalização, ou infração média somada a outro elemento: risco à vida, larga escala, efeito discriminatório, fora das hipóteses legais, dado sensível ou de criança/adolescente/idoso, ou vantagem econômica com a infração.',
 };
 
 /** Grau do dano (Apêndice I): 0 = sem dano ou insignificante; 3 = irreversível ou de difícil reversão, ou dano por má-fé. */
 export const DAMAGE_DEGREE_LABELS: Record<number, string> = {
-  0: 'Grau 0 — sem dano ou impacto insignificante',
-  1: 'Grau 1 — impacto material ou moral a poucos titulares, reversível com facilidade',
-  2: 'Grau 2 — impacto relevante a direitos difusos, coletivos ou individuais',
-  3: 'Grau 3 — impacto irreversível ou de difícil reversão, ou dano por má-fé',
+  0: 'Grau 0, sem dano ou impacto insignificante',
+  1: 'Grau 1, impacto material ou moral a poucos titulares, reversível com facilidade',
+  2: 'Grau 2, impacto relevante a direitos difusos, coletivos ou individuais',
+  3: 'Grau 3, impacto irreversível ou de difícil reversão, ou dano por má-fé',
 };
 
 /**

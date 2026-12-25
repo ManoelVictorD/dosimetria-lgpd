@@ -49,7 +49,7 @@ export function Historico({ onLoad }: { onLoad: (sim: SavedSimulation) => void }
         ) : null}
         {list.length === 0 ? (
           <p className="text-sm text-ink-soft">
-            Nenhum cenário salvo ainda. Faça uma simulação na aba “Simulador” e salve com um nome — por
+            Nenhum cenário salvo ainda. Faça uma simulação na aba “Simulador” e salve com um nome, por
             exemplo, um cenário por incidente ou por unidade da empresa.
           </p>
         ) : (

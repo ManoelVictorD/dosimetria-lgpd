@@ -113,7 +113,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
       setSaveMessage('Simulação salva em "Cenários salvos".');
       setSaveName('');
     } catch {
-      setSaveMessage('Não foi possível salvar — o armazenamento local pode estar indisponível.');
+      setSaveMessage('Não foi possível salvar, o armazenamento local pode estar indisponível.');
     }
   }
 
@@ -122,7 +122,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
   return (
     <div className="space-y-6">
       <WarningBanner>
-        Simulação educativa, não é consultoria jurídica nem previsão do valor que a ANPD vai aplicar — a
+        Simulação educativa, não é consultoria jurídica nem previsão do valor que a ANPD vai aplicar, a
         autoridade decide caso a caso, com contraditório e ampla defesa. Confirme com seu contador e seu
         advogado antes de qualquer decisão. Os números seguem a Resolução CD/ANPD nº 4/2023 e, quando
         marcada, a minuta da CP 02/2026 (ainda sem vigor).
@@ -130,7 +130,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
 
       <Card>
         <SectionTitle index="01" title="O caso">
-          Descreva a situação da empresa. Só o faturamento é obrigatório — o resto tem valor padrão que
+          Descreva a situação da empresa. Só o faturamento é obrigatório, o resto tem valor padrão que
           você ajusta ao caso.
         </SectionTitle>
 
@@ -160,7 +160,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
 
           <Field
             label="Titulares afetados (opcional)"
-            hint="Não entra na fórmula — ajuda a classificar a gravidade (larga escala pesa para 'grave')."
+            hint="Não entra na fórmula, ajuda a classificar a gravidade (larga escala pesa para 'grave')."
             error={errors.titularesAfetados}
           >
             <input
@@ -235,7 +235,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
                 className="h-5 w-5 accent-wine-800"
               />
               <label htmlFor="dados-sensiveis" className="text-sm font-semibold text-wine-900">
-                Sim — há dado sensível, de criança/adolescente ou de idoso
+                Sim, há dado sensível, de criança/adolescente ou de idoso
               </label>
             </div>
           </Field>
@@ -244,7 +244,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
 
       <Card>
         <SectionTitle index="02" title="O que pesa a favor (atenuantes)">
-          Atenuantes reduzem o valor-base — a soma delas pode cortar a multa em até 75% ou mais, conforme o
+          Atenuantes reduzem o valor-base, a soma delas pode cortar a multa em até 75% ou mais, conforme o
           momento em que cada medida é tomada.
         </SectionTitle>
         <div className="grid gap-5 md:grid-cols-2">
@@ -318,7 +318,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
           />
           <Counter
             label="Reincidência específica"
-            hint="+10% por caso, até 40% — e tira a advertência"
+            hint="+10% por caso, até 40%, e tira a advertência"
             value={input.reincidenciaEspecifica}
             onChange={(v) => update({ reincidenciaEspecifica: v })}
           />
@@ -338,9 +338,9 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
       </Card>
 
       <Card>
-        <SectionTitle index="04" title="Minuta CP 02/2026 — uma conduta, várias leis">
+        <SectionTitle index="04" title="Minuta CP 02/2026, uma conduta, várias leis">
           A minuta em consulta propõe somar uma multa por lei quando a mesma conduta viola mais de uma
-          norma (LGPD, ECA Digital e Marco Civil). Hoje ela não vale — marque para ver o que mudaria se o
+          norma (LGPD, ECA Digital e Marco Civil). Hoje ela não vale, marque para ver o que mudaria se o
           texto final for publicado como está.
         </SectionTitle>
         <div className="flex items-center gap-3 rounded-lg border border-wine-200 bg-white px-3 py-2">
@@ -358,7 +358,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
             className="h-5 w-5 accent-wine-800"
           />
           <label htmlFor="cp02" className="text-sm font-semibold text-wine-900">
-            Aplicar a minuta da CP 02/2026 (projeção — ainda não vigente)
+            Aplicar a minuta da CP 02/2026 (projeção, ainda não vigente)
           </label>
         </div>
         {input.applyCp02 ? (
@@ -392,7 +392,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
                 className="h-5 w-5 accent-wine-800"
               />
               <label htmlFor="mesmos-fatos" className="text-sm text-ink-soft">
-                <strong className="text-wine-900">Mesmos fatos e mesmo fundamento</strong> — as normas
+                <strong className="text-wine-900">Mesmos fatos e mesmo fundamento</strong>, as normas
                 protegem o mesmo bem e os fatos de uma infração bastam para caracterizar a outra (art.
                 4º-A, §1º da minuta: vira infração única, com a pena da norma especial ou a mais grave).
               </label>
@@ -446,14 +446,14 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
 
             {result.summedAcrossLaws ? (
               <p className="mt-4 rounded-lg bg-gold-100 px-3 py-2 text-sm text-wine-950">
-                <strong>Minuta CP 02/2026 aplicada:</strong> a mesma conduta viola mais de uma lei — as
+                <strong>Minuta CP 02/2026 aplicada:</strong> a mesma conduta viola mais de uma lei, as
                 multas foram somadas (art. 4º-A da minuta). Sem a minuta, só a LGPD contaria.
               </p>
             ) : null}
             {result.singleLawApplied ? (
               <p className="mt-4 rounded-lg bg-gold-100 px-3 py-2 text-sm text-wine-950">
                 <strong>Infração única (art. 4º-A, §1º):</strong> identidade de sujeito, fatos e
-                fundamentos — aplicou-se uma só multa, a de maior valor (
+                fundamentos, aplicou-se uma só multa, a de maior valor (
                 {result.singleLaw === 'eca-digital'
                   ? 'ECA Digital'
                   : result.singleLaw === 'marco-civil'
@@ -483,7 +483,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
                         <td className="py-2 pr-2 font-semibold text-wine-900">
                           {b.lawName}
                           {b.isDraft ? ' (minuta)' : ''}
-                          {b.capped ? ' — teto aplicado' : ''}
+                          {b.capped ? ', teto aplicado' : ''}
                         </td>
                         <td className="py-2 pr-2">{(b.baseRate * 100).toFixed(3).replace('.', ',')}%</td>
                         <td className="py-2 pr-2">{formatBRL(b.baseCents)}</td>
@@ -500,7 +500,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
               </div>
               <p className="mt-2 text-xs text-ink-faint">
                 Fórmula: Vmulta = Vbase × (1 + agravantes − atenuantes), travada no teto legal. A faixa
-                (piso–teto) usa a alíquota mínima com o máximo de atenuantes e a alíquota máxima com o
+                (piso a teto) usa a alíquota mínima com o máximo de atenuantes e a alíquota máxima com o
                 máximo de agravantes.
               </p>
             </div>
@@ -512,7 +512,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
                   <strong className="text-wine-900">Advertência é possível.</strong> Infração leve ou
                   média, sem reincidência específica: o regulamento prevê advertência quando não há
                   reincidência específica ou quando bastam medidas corretivas. A ANPD pode, ainda assim,
-                  aplicar multa — a decisão é caso a caso.
+                  aplicar multa, a decisão é caso a caso.
                 </p>
               ) : (
                 <p className="mt-1 text-sm leading-relaxed text-ink-soft">
@@ -527,7 +527,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
               <h3 className="font-display text-lg font-bold text-wine-900">O que fazer agora para reduzir</h3>
               {result.reductionPlan.length === 0 ? (
                 <p className="mt-1 text-sm text-ink-soft">
-                  Todas as atenuantes do regulamento já estão aplicadas nesta simulação — o valor estimado
+                  Todas as atenuantes do regulamento já estão aplicadas nesta simulação, o valor estimado
                   já é o menor que o modelo permite para este caso. O próximo passo é documentar cada
                   medida (atas, prints, políticas) para comprovar na fiscalização.
                 </p>
@@ -541,8 +541,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
                       <div>
                         <p className="font-bold text-wine-900">
                           {action.title}{' '}
-                          <span className="text-sm font-semibold text-wine-700">
-                            — economiza cerca de {formatBRL(action.savingCents)} (de{' '}
+                          <span className="text-sm font-semibold text-wine-700">, economiza cerca de {formatBRL(action.savingCents)} (de{' '}
                             {formatBRL(result.totalCents)} para {formatBRL(action.newTotalCents)})
                           </span>
                         </p>
@@ -554,7 +553,7 @@ export function Simulador({ params, initialInput }: { params: ParameterSet; init
               )}
               <p className="mt-3 text-xs leading-relaxed text-ink-faint">
                 Lembrete: na minuta da CP 02/2026, o ônus de comprovar as atenuantes passa a ser do
-                infrator — guarde as evidências. E o incidente tem que ser comunicado à ANPD em 3 dias
+                infrator, guarde as evidências. E o incidente tem que ser comunicado à ANPD em 3 dias
                 úteis (art. 48 da LGPD): não comunicar é a infração mais recorrente da autoridade.
               </p>
             </div>

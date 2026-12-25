@@ -91,12 +91,12 @@ export function Parametros({ params, onParamsChanged }: { params: ParameterSet; 
       version: bumpVersion(draft.version),
       effectiveFrom: new Date().toISOString().slice(0, 10),
       source: `${draft.source} (editado pelo usuário em ${new Date().toLocaleDateString('pt-BR')})`,
-      notes: `Versão editada a partir da v${draft.version}. Confira os valores antes de usar — alíquotas editadas mudam todas as simulações novas.`,
+      notes: `Versão editada a partir da v${draft.version}. Confira os valores antes de usar, alíquotas editadas mudam todas as simulações novas.`,
     };
     const found = validateParameterSet(next);
     setProblems(found);
     if (found.length > 0) {
-      setMessage('A nova versão tem problemas — corrija antes de salvar.');
+      setMessage('A nova versão tem problemas, corrija antes de salvar.');
       return;
     }
     try {
@@ -149,9 +149,9 @@ export function Parametros({ params, onParamsChanged }: { params: ParameterSet; 
   return (
     <div className="space-y-6">
       <Card>
-        <SectionTitle index="01" title="Alíquotas, tetos e fatores — dados, não código">
+        <SectionTitle index="01" title="Alíquotas, tetos e fatores, dados, não código">
           Estes números vêm da Resolução CD/ANPD nº 4/2023 (Apêndice I) e da minuta da CP 02/2026. Quando a
-          ANPD publicar o texto final, edite aqui e salve como versão nova — o motor de cálculo não muda.
+          ANPD publicar o texto final, edite aqui e salve como versão nova, o motor de cálculo não muda.
           A versão ativa é a v{params.version} (vigente desde {params.effectiveFrom}).
         </SectionTitle>
         <p className="text-xs leading-relaxed text-ink-faint">Fonte: {params.source}</p>
@@ -159,7 +159,7 @@ export function Parametros({ params, onParamsChanged }: { params: ParameterSet; 
         {LAWS.map(({ id, label }) => (
           <div key={id} className="mt-5">
             <h3 className="font-display text-lg font-bold text-wine-900">{label}</h3>
-            <p className="text-xs text-ink-faint">{params.laws[id].legalBase} — {params.laws[id].statusNote}</p>
+            <p className="text-xs text-ink-faint">{params.laws[id].legalBase}, {params.laws[id].statusNote}</p>
             <div className="mt-2 overflow-x-auto">
               <table className="w-full min-w-[520px] text-left text-sm">
                 <thead>
@@ -179,7 +179,7 @@ export function Parametros({ params, onParamsChanged }: { params: ParameterSet; 
                           inputMode="decimal"
                           value={pctField(draft.laws[id].rates[g].min)}
                           onChange={(e) => setRate(id, g, 'min', e.target.value)}
-                          aria-label={`Alíquota mínima ${g} — ${label}`}
+                          aria-label={`Alíquota mínima ${g}, ${label}`}
                         />
                       </td>
                       <td className="py-2 pr-2">
@@ -188,7 +188,7 @@ export function Parametros({ params, onParamsChanged }: { params: ParameterSet; 
                           inputMode="decimal"
                           value={pctField(draft.laws[id].rates[g].max)}
                           onChange={(e) => setRate(id, g, 'max', e.target.value)}
-                          aria-label={`Alíquota máxima ${g} — ${label}`}
+                          aria-label={`Alíquota máxima ${g}, ${label}`}
                         />
                       </td>
                     </tr>
@@ -204,7 +204,7 @@ export function Parametros({ params, onParamsChanged }: { params: ParameterSet; 
                   inputMode="decimal"
                   value={pctField(draft.laws[id].cap.pct)}
                   onChange={(e) => setCapPct(id, e.target.value)}
-                  aria-label={`Teto percentual — ${label}`}
+                  aria-label={`Teto percentual, ${label}`}
                 />
               </label>
               <label className="text-sm font-semibold text-wine-900">
@@ -214,7 +214,7 @@ export function Parametros({ params, onParamsChanged }: { params: ParameterSet; 
                   inputMode="numeric"
                   value={String(Math.round(draft.laws[id].cap.absoluteCents / 100))}
                   onChange={(e) => setCapAbsolute(id, e.target.value)}
-                  aria-label={`Teto absoluto em reais — ${label}`}
+                  aria-label={`Teto absoluto em reais, ${label}`}
                 />{' '}
                 <span className="text-xs font-normal text-ink-faint">(atual: {formatBRL(params.laws[id].cap.absoluteCents)})</span>
               </label>
@@ -227,7 +227,7 @@ export function Parametros({ params, onParamsChanged }: { params: ParameterSet; 
           75% / 50% / 30% conforme o momento; boas práticas 20%; medidas 20% / 10%; cooperação 5%;
           reincidência genérica +5% por caso (até 20%); específica +10% por caso (até 40%); medida de
           orientação descumprida +20% por caso (até 80%); medida corretiva descumprida +30% por caso (até
-          90%). Os fatores não são editáveis nesta tela — eles seguem o Apêndice I; para alterá-los,
+          90%). Os fatores não são editáveis nesta tela, eles seguem o Apêndice I; para alterá-los,
           exporte o JSON, edite e importe de volta (o arquivo passa pela mesma validação).
         </div>
 

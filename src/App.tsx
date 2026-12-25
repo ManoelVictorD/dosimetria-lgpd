@@ -60,7 +60,7 @@ export default function App() {
             Dosimetria LGPD
           </h1>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-wine-200 sm:text-base">
-            Quanto a ANPD pode multar a sua empresa — pela regra que vale hoje e pela minuta que pode
+            Quanto a ANPD pode multar a sua empresa, pela regra que vale hoje e pela minuta que pode
             valer amanhã. Simulação educativa, local e gratuita: nenhum dado sai do seu aparelho.
           </p>
           <div className="mt-4 flex flex-wrap gap-2 text-xs font-bold">
@@ -107,7 +107,7 @@ export default function App() {
       <footer className="border-t border-wine-200 py-6">
         <div className="mx-auto max-w-5xl px-4 text-center text-xs leading-relaxed text-ink-faint sm:px-6">
           <p>
-            <strong className="text-wine-900">Dosimetria LGPD</strong> — simulador educativo da multa
+            <strong className="text-wine-900">Dosimetria LGPD</strong>, simulador educativo da multa
             administrativa da ANPD. Não é consultoria jurídica, não é previsão do valor que será
             aplicado e não substitui contador ou advogado.
           </p>

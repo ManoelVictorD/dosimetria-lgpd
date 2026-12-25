@@ -97,7 +97,7 @@ export function FineGauge({
         </text>
       </svg>
       <figcaption className="mt-1 text-center text-xs text-ink-faint">
-        Escala logarítmica — a faixa pode ir de centenas de reais a dezenas de milhões. O teto legal corta qualquer valor acima dele.
+        Escala logarítmica, a faixa pode ir de centenas de reais a dezenas de milhões. O teto legal corta qualquer valor acima dele.
       </figcaption>
     </figure>
   );
