@@ -72,3 +72,31 @@ divergência resolve-se por evidência da disciplina, nunca por média.
   vocabulário geométrico onde há gráfico/radar, sem dependência nova.
 - Watchlist sem licença (edge-ai-for-beginners, Qwen-SVG) NÃO usada
   como referência aprovada.
+## Passada ESP-08 a ESP-14 (2026-12-26)
+
+- ESP-08 desktop: N/A. Aplicativo web instalável sem Electron; nenhum
+  processo desktop decide sobre certificado TLS.
+- ESP-09 IoT: N/A. Sem firmware ou dispositivo; a régua da ANPD é dado
+  versionado, não hardware.
+- ESP-10 cloud e SRE: PASSA. Orçamento de erro em `docs/SLO.md` com
+  janela de 30 dias e parada de mudanças de parâmetro como consequência.
+- ESP-11 ofensiva: N/A. Sem servidor ou API própria; página estática
+  com banco local não emite CORS nem reflete origem.
+- ESP-12 defensiva e AppSec (SSDF PW.7): PASSA, decisão abaixo.
+- ESP-13 privacidade: PASSA. Registro do art. 37 em `PRIVACY.md` com
+  simulação, histórico e parâmetros guardados só no aparelho.
+- ESP-14 QA: PASSA. `tests/transicao-estado-esp14.test.ts` atravessa
+  advertência possível e multa simples conforme gravidade e
+  reincidência, 6 de 6 transições do modelo, com teto cortando o valor.
+
+### Revisão por tipo de mudança (PW.7)
+
+| Mudança | Revisão legível | Análise automatizada existente |
+|---|---|---|
+| Alíquota, fator ou teto | Fonte normativa relida e conta refeita | Vitest do motor, ESLint, Semgrep |
+| Esquema de entrada | Limite e mensagem lidos como usuário | Testes de esquema e de propriedade |
+| Histórico e banco local | Migração pensada antes do código | Testes do Dexie, CodeQL |
+| Dependência | Lockfile revisado por inteiro | npm audit, Gitleaks, Scorecard |
+
+Triagem da passada: nenhum parâmetro sem fonte encontrado na leitura;
+lacunas eram de registro e de transição, fechadas nesta passada.
