@@ -100,3 +100,12 @@ divergência resolve-se por evidência da disciplina, nunca por média.
 
 Triagem da passada: nenhum parâmetro sem fonte encontrado na leitura;
 lacunas eram de registro e de transição, fechadas nesta passada.
+
+## Semanal 28/12/2026, frente C: botoes fora do viewport
+
+Decisao com prova visual: em 320, 390 e 430px a aba Aprenda ficava
+fora da tela, atras de rolagem interna da lista de abas sem nenhuma
+indicacao de que havia mais uma secao. Nao era artefato de metodo.
+Correcao: a lista de abas quebra em linhas, preservando a identidade
+e o alvo de toque. Reverificado nas larguras afetadas e em 768px,
+sem rolagem horizontal da pagina e com todas as abas visiveis.

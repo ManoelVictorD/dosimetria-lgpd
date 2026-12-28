@@ -71,7 +71,7 @@ export default function App() {
           </div>
         </div>
         <nav className="border-t border-wine-800/60" aria-label="Seções do app">
-          <div className="mx-auto flex max-w-5xl gap-1 overflow-x-auto px-4 sm:px-6" role="tablist">
+          <div className="mx-auto flex max-w-5xl flex-wrap gap-1 px-4 sm:px-6" role="tablist">
             {TABS.map((t) => (
               <button
                 key={t.id}
